@@ -5,7 +5,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 /* Bo'lim turlari. Yangi bo'lim qo'shmoqchi bo'lsangiz shu yerga qator qo'shing. */
 const TYPES={maqola:{sec:"maqolalar",label:"Maqolalar",one:"Maqola",hint:"Fikrlar, esselar va mulohazalar"},sher:{sec:"sherlar",label:"She’rlar",one:"She’r",hint:"Original she’rlar va ijodiy yozuvlar"},arxiv:{sec:"arxiv",label:"Arxiv",one:"Xotira",hint:"Xotiralar va hayotimdagi muhim lahzalar"},kitob:{sec:"kitoblar",label:"Kitoblar",one:"Kitob",hint:"Oʻqigan kitoblarim va fikrlarim"}};
 const SEC=Object.fromEntries(Object.entries(TYPES).map(([k,v])=>[v.sec,k]));
-const DEF={name:"Sayt nomi",author:"Ism Familiya",tagline:"Qisqa shior yoki tavsifni shu yerga yozing.",intro:"Oʻzingiz haqingizda bir-ikki gap yozing.",bio:"Qisqa tarjimai holingiz.",about:"## Kirish\n\nOʻzingiz haqingizda yozing.",email:"",telegram:""};
+const DEF={name:"Sayt nomi",author:"Ism Familiya",tagline:"Qisqa shior yoki tavsifni shu yerga yozing.",intro:"Oʻzingiz haqingizda bir-ikki gap yozing.",bio:"Qisqa tarjimai holingiz.",about:"## Kirish\n\nOʻzingiz haqingizda yozing.",email:"",telegram:"",channel:""};
 const MON=["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentyabr","oktyabr","noyabr","dekabr"];
 const fmt=s=>{const d=new Date(s+"T00:00:00Z");return isNaN(d)?"":`${d.getUTCDate()}-${MON[d.getUTCMonth()]}, ${d.getUTCFullYear()}`};
 const norm=s=>String(s||"").toLowerCase().replace(/[\u02bb\u02bc\u2018\u2019`']/g,"");
